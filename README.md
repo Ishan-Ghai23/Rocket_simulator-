@@ -32,7 +32,7 @@ A 2D multi-stage rocket simulator written in C++ with a Python trajectory visual
 
 Not every configuration makes it to orbit. Below is a trajectory from a 4-stage test (`Rocket: Arjun`) where insufficient upper-stage acceleration and inter-stage coasting caused the vehicle to lose altitude and crash at ~500 km downrange:
 
-![Failed 4-Stage Trajectory](fail_case.jpg)
+![Failed 4-Stage Trajectory](fail_case.png)
 
 ### Why It Crashed
 - **Heavy 4-Stage Stack:** Carrying the extra dry mass of 4 stages reduced Stage 1 & 2 acceleration, causing Stage 1 burnout at ~25 km and Stage 2 apogee at only 61 km.
