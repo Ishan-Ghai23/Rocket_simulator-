@@ -28,7 +28,16 @@ A 2D multi-stage rocket simulator written in C++ with a Python trajectory visual
 ├── test13.txt        # Sample trajectory output for testing the visualizer
 └── README.md
 ```
+## 💥 Example: Failed Simulation (4-Stage Crash)
 
+Not every configuration makes it to orbit. Below is a trajectory from a 4-stage test (`Rocket: Arjun`) where insufficient upper-stage acceleration and inter-stage coasting caused the vehicle to lose altitude and crash at ~500 km downrange:
+
+![Failed 4-Stage Trajectory](fail_case.jpg)
+
+### Why It Crashed
+- **Heavy 4-Stage Stack:** Carrying the extra dry mass of 4 stages reduced Stage 1 & 2 acceleration, causing Stage 1 burnout at ~25 km and Stage 2 apogee at only 61 km.
+- **200s Inter-Stage Coast:** Between stage separations, the simulator models a 200-second ballistic coast under gravity (`-9.81 m/s²`) before the next stage ignites—draining vertical velocity before Stages 3 & 4 could circularize.
+- **Result:** The vehicle re-entered the atmosphere and impacted at `X ≈ 500 km` instead of reaching orbital velocity.
 ---
 
 ## Menu Options
