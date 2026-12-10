@@ -1,6 +1,6 @@
 # 🚀 Arjun Rocket Simulator
 
-A 2D multi-stage rocket simulator written in C++ with a Python trajectory visualizer. You configure your rocket's stages, pick a target orbit, and the simulator calculates delta-V, burnout velocities, and the full flight path which you can then visualize as an interactive plot.
+A 2D multi-stage rocket simulator written in C++ with a Python trajectory visualizer. You configure your rocket's stages, and pick a target orbit, and the simulator calculates delta-V, burnout velocities, and the full flight path which you can then visualize as an interactive plot.
 
 ![Rocket Trajectory](Screenshot.png)
 
